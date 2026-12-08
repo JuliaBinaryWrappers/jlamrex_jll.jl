@@ -1,0 +1,1767 @@
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "16e76b889530e91015815c691f53e9f19b621a6d"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "e31b93fe955b4cd390b856d57f60a9240984902698056c32645f760d36f265eb"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1446cb6c44c4bddd9b3ab168d329490343136814"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "e553a9686509bc489aa336f2364abfaf20847c5681865e5b58e8dd5510c5fbce"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c24ee81e0f98f317604068c4ce9dff770c46613e"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "71916746c9a61918bd5c2b3e86836221ceb67586302e9f21608de1389c462253"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "8ee2162f2f5b9036a126f743e6999b51035670e5"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "c789bc9574b8d2794f446c5acacf000368c51d49fe658cd622ecec8cdfc6c104"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "4c445f1f14434bc388c7a4ff9af19e96ea10d27c"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "f7b7c9e0496523f398e045a1893ca253a8dbce9396cd4ab350b0fca4bd3bf678"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "446706b460e4a80e483c886cbe47b11b9dc76f45"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "8e8e711c7698bba9c5c93eb775bffcee63770425bde5247d57b5104121cc7846"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "cd9da219574a937a1b90645d9a51052ec1df9ed6"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "06c515f870dfba7fe26af10a556d611ed1d9284d260630581772d182693f478f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "150be9004572a107a2b22f3165613ac206598a85"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "e4d777f9a603be128baa7d1de5e42146933bf2dbc17797d6e0fca8648e24c2f9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ba4718ad858678e04cb8e7a7d63f74d871b8b3f3"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "f232f7447d892c43bcb8d7054001e9b9718810dd3f37f8175a7710a15232f9f5"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "e7bc2301a6cc2033d296203842b23528d2cb2776"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "597243c6b11ad7755d409568e257ee5d2b5a5f3ee9bf770319f210503e2f9a4d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "404b9830a3ff0cc00fd797f89ca0d9dc1ef3b6f2"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "626d67a73a39daeefe63ede250b0a1ef1475b007fb52d813e8e620a64b21e207"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "2a5605368b5c7157531f759451b06ccf92d8b7e7"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "fd163ed137c5ee0596209ba6bf59cd6c1cffb3cdc8e2e902aa464bf3e8d623bc"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "68018e4092c3ac6eaccbeb1bfb331dead6a7cbed"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "c639aabe230d5569a45ab236b6bfa7e6c16d4f006fe4d69c14c074062d9b279b"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "cc63d64c9e390a05f75d36e55b21dae49fec02b0"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "dcfaa7a51358f185b80504454e4d5fb1a483af0654c3ad22c98af632dba14474"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "eec02215d6ff35f6c8936b8308bcdf4ec9804b93"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "9b8ae44efd6c362ed3d42d5a0a623a36865add82e92c205a2b46143b5cd791c2"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "27b7d15525f12e163dd91f5eee77c7181d81958d"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "7eaaa9ec0ff01872324bd71cad4175e3d357ae3676f9125c924d9117cea93d0d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "a9360c2b8332a4624b5fa70eefccce2d38612cc7"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "53a0a7ebf4012e57af315d2688f9e4acafe77aa1a8c7951e9366bf864bb182d7"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "c300a5882a4b4e24c5c14f2515905353d13fd7b9"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "2d3e1b0e12c805725008b19463371ea4d805a9389d39e3665217890b34b8fa8c"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "52f93bb6d06c0e50a9bd3821a8dea6a5b8b975bb"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "cd7205861dd59214027e2278c14d4e3200b29e985040d55425c91dd4da3295ca"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d1d80f6b3b548d33d9afeb0071ef7709775bcdab"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a6c5729d818a983c1be8f8b1528676d4bd0c75886709044307ac8da076a72e98"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a901f0aa068ab321eedb5edd79d513cdab78b56a"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "5e5cf9317219eb66009b820034e0b1b438735a4c684ea211e7df9a12068a1851"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "50ac54dc5fa79f4792219674e50a15397018ec89"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "dffcfd0b04ae638a248182b2a0ee1b03dce9939afd7cfac3e76949ffbd68efde"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ad6e1c4044c03053f7a99b1d4520bdbc283f1799"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "fb68f871be008c3e5c99db2203d92bf02d378d870b38d4d5eb0f02a34fb9e644"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "078e7205a6167ae488a8c0c3c399016dd0079602"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "9db944ce898cd3600d68d1c076e9b3b4c0fd0d9d5cb06bb00bab8d82994e279e"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "2ff0009baee189782d4ed73cba41552ec1d9d70d"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "4d650bbc610406cd81f69d8b2371fe9e9cffc800a9a896c2ac8b3e2a4ed16466"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "277b4799f31100ae456c35794638e4a75ca82f80"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "39247cb29559211829803d96e28a578c7bd55ec1666ec3685b5e5bf693e8dc74"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "7151fa87ffdeaa47f636dc8cf5ea69ccceca9fe4"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "f2a5c613d1cae6db55a989ffc86eb878698d2f8e5e8488ad3b7767755f116c7d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "aec44bc1c3fcc2cc65aa88a3bf2ff1ca93e36c58"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "360f21485566025425f154fd7cafa8cc6dbcedcd58fffca790b9fafd32392de8"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d1c9cac037d5190d698efd708826450f6c0306e5"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "82c86ace0e884be41edfcb40010a4ad3344fa8e8f6259378976dde23e19794e7"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "49699564baf83490d147230acade9ad5c084c9d4"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "309cf60cf8ad70c91b104787c16684402b8c676d5b5633f6716bf237681eaace"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d612e21d58bb14a4fe5ab62061cf90150ad30aa5"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "b6b2ac7b350dc887c34e98f32c62ae07507effea1e8883db8699b2699815a772"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "641ae291150d92f97d8dd26a109681de9a2fab74"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "4af3a52e14742d4ffde3bb7a8b001d3f27971ad196b8e1e17fba788c34972f56"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "f479fccf15590e3bc092687b1203dbf9b5844629"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "e136df18504dce9cb3e4956808b2787e573fb1c847b236bbc8fa9aa3c644fd85"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "f169dcbe49e156bf847f77e6714085f9130669d5"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "ede822d010c2ef2824c55bbdf8de61fbc0c264beebc5de03ecddd8f0fa7d4f72"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "b19f974137eb1195c49695aa024029d609a9fd9e"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "09245f51643f3350c9c84782423130ad26b245336c37841213cc88fbad098df7"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "895006134e973acde2d81ec5ae5751f860ee4f11"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "95599b7d22c373ef3b001aa0866d0c429257097156ba7b4adf297b6f938f32e9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ed75b6053e4d114145d5632f856c88b30916122a"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "4e88ac5100718f50e4e6113f38bc83a54906070da6724d99baccd2e54b379c04"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8d9e3008efa225a23104a6624b8b06ef43bb1561"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "d61d6511250c1e425449c086088ccca8f3d6a0d5fa56ad7f6e8468d757da9804"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ad59725384bed6d571c01698408db1a54bdea21e"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "6a599fe350e39898880ffe34f6c1bd3097ad8ec6cf2bee115149af0c60844a67"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "030cfa3a8dba74bc9c89d7283f15bedc3e5c5026"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "e5ffc016c23f482d784f5aa40c5ec3b2334c3b304339ed1b1894caa3f6c11264"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "501749953486a2304383ac5fc9b86aa0c01d53be"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpiabi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "d3441a38d6ab3af6b3ed016bb6c82fc494eac3b05fc7d526b10717e75ce74bd2"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "e94efdad75fea65eb0ce2d3a10fdc6249c401674"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "55155d02b650281e52a1d593eeb37e8650174d97620110d68b3a8193c999ee71"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "b1c0115a7e5ecfdd5b6ce780eb7be6c6570624c7"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "71b3b9d409b624e37065926b21fdf2c4cb837132883503ed544f91aa1b96bf8d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6693c8e0c534f3f77f9e2351b0b7bfd69bafed47"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "721e5bc7d0e444588f73f1eb28f082866666e18f6500f9490617a178a3fe1555"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "34ea3a43e7767e6bd9b34ca6d2e32482d982a954"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "26a11bedac141d1b5b26c8ec5b17f242551be5113c37ed514c78eede75b784f3"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "54abdbdd66b5aed9d2f077e50fe2815ce11ac992"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "f170673c0969109abec8782e444a3a873a427cfbeabbbfe86b5725a68ad80478"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "29e0a62eff549d58ec9989d6004df289f4282942"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "9bb7abc38f10c934740a1590f01edf0e1403430abc5a8373f74f9d31b3daadf3"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "434acd02c0aaf1f3e16ad0d2f2020075a38a7ad9"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "608fa4e407c64b97946fb6640933e1804b4e5f93994def74fc618615b57d335f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "43901081abc7b09125bfa136fb0ba936be3c6712"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpiabi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "690aa2381ff437bf6efc0df3f45e6ba90d1d0dadd01aa3169b8a3d4d9a119d4b"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6d85d187a5a33d1e0ea2509901b3a73e4fa8f156"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "d0d68d1b3d2caf0344294ab7ad0babdc24d2f93bc6ee08afae8375452fc46f1c"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "43ecfd44b8bfdd4974ce8557c31e6de119bd2066"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "e328e20cb5310c90639212355bdc90c1abb6ab976117cb9ba223f3812e7ba05f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a50e1a152d64a95e12be171978e87b138aa8c574"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "b66e722a06a67dda99654654dce9600e01e15f48a0093c6a8946142bcb4eb673"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "cb4ea33ffc8c8a97ade88ae8920a90f2c74e7c09"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "07b9e6bbb561bff1d2536f50920a898bc17bc321e53815e082625b03e65b9f2a"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "7dd324b1d5a7d83c6a408d142ff0c6d80e7367e8"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "4667b547bafe75e15ec02981de28b1822a710d9cba2c9fdf148f94296a197d0f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "d856d550cd5247fd3bffab43cbb43fa80de7763a"
+julia_version = "1.10.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "67c4e270dbecf88cd4823ab47dafe275522b58a2b16f0679b77c61f7c99f8dcd"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3a6a5109c39c4efd50e6e0a5c05b2933a7222c93"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "bf042f82741300ba1c8c1f61103277838accf99b9df5f6f1a82fdb69d143f0fb"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "91e3f3b190b5737a8b60f31fffbde250801af328"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "ab04a3b7b68e9909bf4bf2b0532e97f2423f900b1a2d7ef3e7de3e84f94a72c8"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "2d09ffeaf12ea05387c2a4dfdde69141d543cf14"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "0cd55f508fabbca6500c1bfcfdf8df04b3c376a2f82108d45ef818ca30976bb4"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "4ad0d88698d38267f800d7e129e54faf59bb1aee"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "f938c1457c85a08bae07a8144e6bbc748e2dff33d7879e42a06e7e5fc4a3e53f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "93af09984b03d53fcd35af4dfd85715bbbafa384"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "2ad276dd3a7dd8ed9af00e0248c7873f3c36a101e9cf0fc3d8721a3fe89cda75"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "cbd1c7548eabef091dd4e8f07cbf24d92b0456ac"
+julia_version = "1.11.1"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "409972b643dacb4d9067e918d2ce3774b09488d22ba907a1c2c1e76ead380292"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "911a2b3aa20858196efe961461e904830ddfa7aa"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "7052a823b1024d9cc915d072bc06390942d7b74f003bba814f169952c2e7ce01"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "de3d9bfa9c48d376bdc64b72b6c956ade2d677ee"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "42a8a01c32f1436bc2c8147243f7b96707c92f2c3d36fa07318fe479ca7d2926"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b38dfb3afccdf26fd29d70d2c26efed3ffbf6dad"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "d8b57b19e67151eeffbdc887b2ced56235e010bfc01c4c0cdc7b5b2456c13e3e"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "046919f2f6f2b0781ee06df73144a51586c64af3"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "f054bde6fd805ac282a81c3d1bd8730678db5a56563476b7079bc7f69bcdcef8"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "185fe09d5855657cf37bbaadcade888d1c179f43"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "1cdcf38b9985bd06ba3e51ff95a7676f4e68e9fee421c5c938dede2f4979affe"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "a7baba9ff10b90425c24b38bc27a8e86411869bf"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "37ed59b5ec46f0abc7a0fca6d6f28a4ec6563f0a71946f15dd98f44cd161f47b"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "a9bdb2536eb51b57039225570d4b79d5f806c098"
+julia_version = "1.12.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "2eb93b82abc99f3bb5461b078caaec4ca8c11d7733fa446dfd856ba84cb73803"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "433fc1bdcbd0bb64db069daf8fd237df8c09d192"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "4d306d7d422c636be3f6484b2f4b9bb8322582d1c99d33ea4025cc97b66bcacd"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "9b16730569d1a1b10dacc2e598d4e0368fd7e286"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "ebcbe5779ce787475de16315d9da6fbb6009741fcc79c677ed683b1437bd9d0f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1dc1dd72cf40313e0dd2d88f5cbacb901ab7c9a3"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "33e06755748cf2915400d34fc026446db1af8a16fab64c191f2fc0eb259ec357"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f9e04ef253bbf777677ad3581e8f005ddb7a5810"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "13e52595f6fde79f9c2d7d9c0f3dd79358c0a9e5374568f04903e9198439be2c"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "2da9c13a0dd06c253486792cb97abf570d66136a"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "1d7485baff0037df9253436771177ab085ad6f4172550cd0a0ff6b6cb863ff4b"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "ad8bd1f159c01d9e98c8e242a2dad8086883634a"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "c96c74b512477c9ab196b82d7f1367c90b8c2bac9a38b08c562546d7cd1f722f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "4511e3746abc90c6d98c190adcd1d3fc95af3169"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "6321fb8956f29510d57dbb19df61b195577458cb274d5cb73d19fa6f6ceecfad"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "a3cec676448e0e5adbfd854dc6268a6372a072ae"
+julia_version = "1.13.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "d0d241c703f8afbc54044d0cc9dea4c9c18784c122bbb22aa114f6425f80d4fb"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "e2d84cb5d87bd976edded34dae29e2838cda40ea"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a2e75b9b2f614eb0ed9d1a0bdd7446736545c293eb1cf8b56a83f28a7fe1218d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "838597c6dc14a9624dceaad19d7b30b189d3eaee"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a9bcb50ce4a3d9844d3aecf518e482a148b40e5446510c1b0f0c66416cdc2041"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "05d521f7a8c49100fd3351c719726505b6ed4c02"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "5222a220f65e7fdd2293465fc0116a6c7e6f4fc3e5d354bbe99b31e216a811fc"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "986c5d6daa84825b5bef9fd96ca6c1d1efd9d8b3"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "89decf0e4159212377206353f0a78f8d2fd503a15a4fc689d40dd356789c06b9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "23b4744cbfadfc42811454bd26943d613dbf8ee7"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "661e06691094649054b1ceba7c5f84becef4c55469fe7e8d38c431433bfdbd16"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "47c56d90cab1608ac0eb689ef5188427a409e406"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "0a7f1eb3949d71b1757a6f34ef500c77f6c0ea4d1651a718b858fcd6090be68e"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "7230194c1cae11e267c1671502c38902821eee9e"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "3e0d17764b82e30548c3d0a3b4101d048d53da2b6a608b2c1d5780465697a82b"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "5700a9955e5d82b09e284dcb90b17fc5ad95b780"
+julia_version = "1.14.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "3936366fee01a8be04e8d629495648794ef05cf023bcc2cbbc1fa293d5452a3f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b55f86902c68e0efda07cf8d96ffc608a9ef95a6"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "f8d027ff9e514886927d594b35395fe730078d89779e4de04daf9f6a3978c129"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "271e5702bfb05d469072ada86ae40da8a1038e9f"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a514ee932f5937fc4c4bc2491f42984a09e77621c85870363602f57316aa2c9f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "bb921f59bbf677fea20d2ff8ac4768e332056dba"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "0fe3c341235ed46e9aafd207b87c15c7593760307b564b879b60b70a4d745719"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3e8ec6548e606bbdf75ce5545f19b7e5f546722b"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "46846e07403beb9a4304334c88a02cee92d6644cbde570196b59f4c7c222e69a"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "9dd54aa2fd9a45bc44301525a7ac9b72b4a2b62b"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "c5f2a3a766b6c3fcf777e1e08d53ed645d34772cf5dad4bded42eece42ae836f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "05231a20db6aac64d1a419ba97d5ce68c518975e"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpich"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "2a9fdfccac72e512dba70cb72382560ad76d887d2b3d177ff44efda692b9a59c"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "dca29de684ea276ea3a86c121c98d0c4eeb4a734"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "b54706d0393aa26e0cae62e17b4beb64eaec333dfdfca981e1474a54ee7146bb"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "c269e1817709eea73bc5f75f744801934dd0cf89"
+julia_version = "1.15.0"
+lazy = true
+mpi = "mpich"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "fc3f7eccb8e0664e2560b77127eebf6e31c143f4ea9be9f3697c4fe287db77ff"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "55f912452b2011308e046a850a3c7d7ffdf6841c"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "9e8c520ec0939dc7c4356cd10d768dc2daa96fd68b64f4c1e3810884ee307d38"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8e4b08a9168653f013d8318b64af48df4141cd79"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "353e3edb83fb7081824e41fea18911af5346ffd38a3e9d5cd69ac27c0e1cb3be"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7a52d5626fe6e86e1ce244af4dcb5c51e0d10026"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "4f4fd09c6d02a623779ed535bcdb87e7e2b578bcdd7c81c841316d0cf8f50119"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f121def6f92f43c624f42d77c72e37725d9ab959"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "86582cb6214af3e792b27fcdb824b9bff4749fbefcab8652ceed38ce5dad2139"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "286cac87302859c89e26bb87ae90d606514446b5"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "869254c0ded42ea0a9e46c7363ec838387678b3d2cf21fbf73874baab0e03346"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "13.2"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "688d26e6e906713fc55d4ee379975637c4ced1a0"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "mpich"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "dfe120e13750a258b879253f8f6acb9970be289c1a32f87bffa6cc9bfd95fd1d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7ede67258676cb81d4aba4d85ba294250fb2a763"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "9693f66d7214210ca0a6c53b1fef91066329f34a7437807d1d3bdbbe35f3f699"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ceef910d2ee392e1b750efbff7cb978ff2247ba3"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "887489fa15e07553c2d0ee53b739918e782ea7fc128a63348e1c389b767361f2"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b5edcfa4a85f66f03ffb142b935a34c4fef33c90"
+julia_version = "1.10.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a7d566f401eb34bf37fcbadaa29151408483c2b71604703edd6d9bce0fb32506"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "c6b165a71176534c9c6331cc2a4936463461733c"
+julia_version = "1.10.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "9166a316b672892444c2706b9e844e940db02ceaed8b1604701ee40be5e105f5"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "5f26cf5e9aff8d5713efbaa93b8d65d5f13015fb"
+julia_version = "1.10.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "804fcd11c30593425b84c065d4465aa663683cbc46457f6e4303e9e1a2bf9ef8"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "a4a8fa74ef3b028a621cded079a54a1a3fbbd533"
+julia_version = "1.10.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "5045a592fd1b42c06824041aab7eec4226649363c32f82acdf93e81aecfdd04f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "87600994a998af2f22a62ae1cab093361d0d2bd3"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "6eadb841fb3516c8ac80a83161658d987d525735ad2dc50f1ad91e9c6cdf28c3"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "158f846cdb2ff5e75a0dba1bcedcb34616bdc79c"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "c6b5fffb54c9ea5602f36dd24e6bb9b9ea0a77d1f69f24f4ff31a7e70a4bcc62"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "cc2950f449a64f29a811c214a8ac673bb82d1682"
+julia_version = "1.11.1"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "6b1a74bfe9268a475686a52d60f19780a2b0877e0c77758b3ca74cd79a93e480"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "5803033af2c20c69f32b0dfb92cb20f02328b5e8"
+julia_version = "1.11.1"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "aae5468f991f9ac88227f5c86d2c402964ace655801af43e3af1942189879678"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "5d5c3104329749cde4e79781840e313a48e4fc9f"
+julia_version = "1.11.1"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "28e6ebba59c24d33b526716a2f80c9956ce080cce97d1ac6838f23c19efdb7c5"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "2ed375e1eadbe20ab19284cde1be62ce2de2ada6"
+julia_version = "1.11.1"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "e9696d45e81de2f4cd354a7abfa31fd84a08ed5113e5c5eddf8bf084cfa3d5bb"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6d1594d7cac98ad819735adbf2f76d7c61a36779"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "34a3649c140756ced39fcb953887b39bd006ae4aa48b00edf3351b365e1604b9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "606f50916c32405a9df34f7802ee548cbcb16726"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a314cc1db470d213bddde49fabed31820637a20f139879a8860e33c68c4da8e7"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "791bfb7af748491f0b5cf3e324685f520dc2e6b9"
+julia_version = "1.12.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "d5c46a157a2949f458c632fb3cf0b280b0092d446a9df24420fed75686795e76"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "f1c356899737232f68330be8e8ced5deb898f285"
+julia_version = "1.12.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "be90046d683d23951d4cd1cac424b328c6045d8a66193d81b95c2ee452406a65"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "3c68ff861e2a758f3461688826f846c5b8272cd9"
+julia_version = "1.12.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "b12a1fae200e2aac91ad10f6b3c59bc3a2f788a9b10179ff92f478b61e525371"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "e1e709bc9ebe558bda2a37d32a3206b314ca462f"
+julia_version = "1.12.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "b6e19554ef17cef16fc32f9c3eba93065fba5be8d1426a86c5d83922e4e5f2e9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "b916a21c37d1dde78c41e37ec0493642d4bca13a"
+julia_version = "1.12.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "93b8e67311a201bcb7c177139128d2b5ab2b07db5f7530b4f209c8cce93246e7"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "aa03374897786347b7b536d183ddb8e82a42dcdb"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "bc24553152357f87afc9c4a026bb85bf5bb325c8b47543e82b5e7150e5f0ee36"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4d90969fc00d129a037b5f4f35a752001ce38567"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "9229aedba4f6b22cc64598b636d1f16ade3c1744eab1fd797bad08cc8657e5b2"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "2b6191f22ba530bd6710467adf39cf693a44da48"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "a943fcb65e35175a8283859e00b746b9a4da0caea7c955994521387d8f6b1089"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ae75251c159986309fa4d39d32038775d1c031f2"
+julia_version = "1.13.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "04c886fa90bedccc43258b004d4edfa92e010928fdc3ccf3b4e55a8952901412"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "447fdc69248e2a2bfafc111ad4e676aca8833099"
+julia_version = "1.13.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "cb739b8349d9f2b1f71d377a9cc0a177e5a2dd003217807c4902c0258c63117d"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "cc4643cf8f9ba0bef081c448bac76258234c2f7e"
+julia_version = "1.13.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "b9c621573bb0f3b325a253be682b626fbc87621e5080ae8b4b2b4df09f960969"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "063919ec098f172c0bd9c3ae94d126967d243b20"
+julia_version = "1.13.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "eab1f1d516f432375ebe3dc384ffe4b4d764f1a42aa1532a81aefc3a660642ca"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "1651c69094e29ddb220f4192eda4f370e02fb8fa"
+julia_version = "1.13.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "cf3375929d1b6b18927b68136d794314fcb62e532568e1dd6c2e3e0dad9be9ce"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0a5d1a9ef8edf0122622af4d0b02b0fd1e0cacfa"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "d572830fa4ea146cad97cf9941ae51e23001557a80eb65f131d0134b04b8eb54"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "aea6e6bb4d3b83b59fe10c75bd5fdd97600261b6"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "6222483074c9521275df57b6df7cfcc36a00a68dd85bd48f72cd5d94f1b437c1"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a967ffc03b94ea16598c11534397e3d90ea46dae"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "8f5e080e00927351d35c23b5840cad26ca007d00da280bf22c04a12f40f15144"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "db9812e93115cc6d0bbaf4c8a01c6a61b9c36c27"
+julia_version = "1.14.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "3c443780ee1a1420eabe0bd223f85bffa0a6a15deb5180f5019dd0cc2f681f5f"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "5572410a34dcb429b39ccf657cbdfcd5155643e0"
+julia_version = "1.14.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "0f81807bf1c964b70d7e6872c5061fbe25a13b1602e188cc72a30a4575cd7ab9"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "ca4ddf0550cf5e4bcd82ebca5fed0a67798f93f7"
+julia_version = "1.14.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "8e984996c9201f277e3023150873e5ba09863d81e4cd626e6a376082c76f7498"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "5d7154c839472addfc8a1b2bf2b20d1879602b60"
+julia_version = "1.14.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "1f0719a6f054055d851c684f6bf8d5f8b93c85a716dffa9a5c3b5606189db929"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "8f58d170f06f1e0e8e8cc06b2646ba31ae6af4d3"
+julia_version = "1.14.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "a92338f20f7dd6d00b172d61c15d02c5c2944c24a16261ec0d38f5d4ffa8ab49"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "67e221ee48b651e9f6dfb0c82a076419af50b2b4"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "27bc76c24dfc8c29414c16948df3a8c0a111079535273d566d5fbdca62e5c475"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d9a86886a79905179f83a553450ea08d7dcfbae8"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "8297aeecc406a8a134a2e604fbb4219a614d2f25cd17a1a0bfbe06c2708a1fb1"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "powerpc64le"
+cuda = "none"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4656b0bdd19de47601b03407088e1b6e285826f9"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "6754716ebe9ee710adaa9cd8565a2e61e1dde376a02e0fb907e64c4557ee6ddf"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.powerpc64le-linux-gnu-cxx11-cuda+none-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "65840ecda36e9d8ae2bd2dcd5577571c19ebd451"
+julia_version = "1.15.0"
+lazy = true
+libc = "glibc"
+mpi = "openmpi"
+os = "linux"
+
+    [[jlamrex.download]]
+    sha256 = "bdc18ec8fd3013c6e01b32da45f214456cc656c9450d40d39a558e8a364a49b6"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.riscv64-linux-gnu-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "ca14c00fc13d3a59fc8655f2b8c2ee9fce49e048"
+julia_version = "1.15.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "675cd152eee71fc129f12b5001fb430dc1ae9a867f347b4bebde3edd0ef39752"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-apple-darwin-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "e2f76250b7df98014927e30dfab0e5be644e0bd7"
+julia_version = "1.15.0"
+lazy = true
+mpi = "openmpi"
+os = "macos"
+
+    [[jlamrex.download]]
+    sha256 = "af9376c8f5fe7f2864565e0efc55365cdc2d33a494c6f22a42a47c5d8d55bcc0"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-apple-darwin-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "x86_64"
+git-tree-sha1 = "4367bb88356cc5d3e0751fbbad471a2a6bc5e05e"
+julia_version = "1.15.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "e54ad412a25baf3c7f38dfa91ad48e8d8ddfbf82a7681f8c9458a0081b8b44ec"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.x86_64-unknown-freebsd-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[jlamrex]]
+arch = "aarch64"
+git-tree-sha1 = "b4875bf3df4b96b7c32ab7eda35d93cce9a94af7"
+julia_version = "1.15.0"
+lazy = true
+mpi = "openmpi"
+os = "freebsd"
+
+    [[jlamrex.download]]
+    sha256 = "0304e79d18b840c78b6edc7c7b3991d847b15eb2ec0367072979fec5075ab5f4"
+    url = "https://github.com/JuliaBinaryWrappers/jlamrex_jll.jl/releases/download/jlamrex-v0.1.0+0/jlamrex.v0.1.0.aarch64-unknown-freebsd-mpi+openmpi-julia_version+1.15.0.tar.gz"
